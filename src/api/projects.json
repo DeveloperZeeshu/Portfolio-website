@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "project_img": "./images/todoApp.png",
+        "project_title": "ToDo App",
+        "tech_stack": "HTML, CSS, JS, React",
+        "project_link": "https://github.com/DeveloperZeeshu/Todo-App"
+    },
+    {
+        "id": 2,
+        "project_img": "./images/web.png",
+        "project_title": "Personal Portfolio",
+        "tech_stack": "HTML, CSS, JS, React",
+        "project_link": "www.google.com"
+    }
+]
